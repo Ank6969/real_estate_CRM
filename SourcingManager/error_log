@@ -1,0 +1,228 @@
+[02-Dec-2024 15:57:35 Asia/Kolkata] PHP Warning:  Undefined variable $image in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 121
+[02-Dec-2024 15:57:35 Asia/Kolkata] PHP Warning:  Undefined variable $name in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 129
+[02-Dec-2024 15:57:35 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 137
+[02-Dec-2024 15:57:35 Asia/Kolkata] PHP Warning:  Undefined variable $email in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 143
+[02-Dec-2024 15:57:35 Asia/Kolkata] PHP Warning:  Undefined variable $company in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 149
+[02-Dec-2024 15:57:35 Asia/Kolkata] PHP Warning:  Undefined variable $rera1 in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 155
+[02-Dec-2024 15:57:35 Asia/Kolkata] PHP Warning:  Undefined variable $gst1 in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 170
+[02-Dec-2024 15:57:35 Asia/Kolkata] PHP Warning:  Undefined variable $aadhar_no1 in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 185
+[02-Dec-2024 15:57:35 Asia/Kolkata] PHP Warning:  Undefined variable $pan_no1 in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 200
+[02-Dec-2024 15:57:35 Asia/Kolkata] PHP Warning:  Undefined variable $bankacc1 in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 215
+[02-Dec-2024 15:57:35 Asia/Kolkata] PHP Warning:  Undefined variable $name in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 229
+[02-Dec-2024 15:57:35 Asia/Kolkata] PHP Warning:  Undefined variable $pass1 in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 249
+[02-Dec-2024 15:58:07 Asia/Kolkata] PHP Warning:  Undefined array key "num" in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/getdata.php on line 8
+[02-Dec-2024 15:58:07 Asia/Kolkata] PHP Warning:  Undefined array key "project" in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/getdata.php on line 9
+[02-Dec-2024 15:58:07 Asia/Kolkata] PHP Warning:  Undefined array key "num" in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/getdata.php on line 8
+[02-Dec-2024 15:58:07 Asia/Kolkata] PHP Warning:  Undefined array key "project" in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/getdata.php on line 9
+[02-Dec-2024 15:58:07 Asia/Kolkata] PHP Warning:  Undefined array key "num" in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/getdata.php on line 8
+[02-Dec-2024 15:58:07 Asia/Kolkata] PHP Warning:  Undefined array key "project" in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/getdata.php on line 9
+[02-Dec-2024 15:58:08 Asia/Kolkata] PHP Warning:  Undefined array key "num" in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/getdata.php on line 8
+[02-Dec-2024 15:58:08 Asia/Kolkata] PHP Warning:  Undefined array key "project" in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/getdata.php on line 9
+[02-Dec-2024 15:58:08 Asia/Kolkata] PHP Warning:  Undefined array key "num" in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/getdata.php on line 8
+[02-Dec-2024 15:58:08 Asia/Kolkata] PHP Warning:  Undefined array key "project" in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/getdata.php on line 9
+[02-Dec-2024 15:58:36 Asia/Kolkata] PHP Warning:  Undefined variable $backacc in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_MasterDB.php on line 55
+[02-Dec-2024 15:58:36 Asia/Kolkata] PHP Warning:  Undefined variable $src_id in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_MasterDB.php on line 56
+[02-Dec-2024 15:58:37 Asia/Kolkata] PHP Warning:  Undefined variable $image in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 121
+[02-Dec-2024 15:58:37 Asia/Kolkata] PHP Warning:  Undefined variable $name in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 129
+[02-Dec-2024 15:58:37 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 137
+[02-Dec-2024 15:58:37 Asia/Kolkata] PHP Warning:  Undefined variable $email in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 143
+[02-Dec-2024 15:58:37 Asia/Kolkata] PHP Warning:  Undefined variable $company in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 149
+[02-Dec-2024 15:58:37 Asia/Kolkata] PHP Warning:  Undefined variable $rera1 in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 155
+[02-Dec-2024 15:58:37 Asia/Kolkata] PHP Warning:  Undefined variable $gst1 in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 170
+[02-Dec-2024 15:58:37 Asia/Kolkata] PHP Warning:  Undefined variable $aadhar_no1 in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 185
+[02-Dec-2024 15:58:37 Asia/Kolkata] PHP Warning:  Undefined variable $pan_no1 in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 200
+[02-Dec-2024 15:58:37 Asia/Kolkata] PHP Warning:  Undefined variable $bankacc1 in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 215
+[02-Dec-2024 15:58:37 Asia/Kolkata] PHP Warning:  Undefined variable $name in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 229
+[02-Dec-2024 15:58:37 Asia/Kolkata] PHP Warning:  Undefined variable $pass1 in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/CP_Master.php on line 249
+[02-Dec-2024 16:09:14 Asia/Kolkata] PHP Warning:  Undefined variable $staff_id in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/dashboard.php on line 26
+[02-Dec-2024 16:09:14 Asia/Kolkata] PHP Warning:  Undefined variable $staff_id in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/dashboard.php on line 31
+[02-Dec-2024 16:09:14 Asia/Kolkata] PHP Warning:  Undefined variable $staff_id in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/dashboard.php on line 36
+[02-Dec-2024 16:09:14 Asia/Kolkata] PHP Warning:  Undefined variable $staff_id in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/dashboard.php on line 41
+[02-Dec-2024 16:09:14 Asia/Kolkata] PHP Warning:  Undefined variable $staff_id in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/header.php on line 122
+[02-Dec-2024 16:09:14 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'Sourcing_Manager) AND Project.status='1'' at line 1 in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/header.php:123
+Stack trace:
+#0 /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/header.php(123): mysqli_query(Object(mysqli), 'SELECT * FROM P...')
+#1 /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/dashboard.php(90): include('/home4/realgblm...')
+#2 {main}
+  thrown in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/header.php on line 123
+[02-Dec-2024 16:12:14 Asia/Kolkata] PHP Warning:  Undefined array key "username" in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/dashboard.php on line 6
+[02-Dec-2024 16:12:14 Asia/Kolkata] PHP Warning:  Undefined array key "project_id" in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/dashboard.php on line 7
+[02-Dec-2024 16:12:14 Asia/Kolkata] PHP Warning:  Undefined variable $staff_id in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/dashboard.php on line 26
+[02-Dec-2024 16:12:14 Asia/Kolkata] PHP Warning:  Undefined variable $staff_id in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/dashboard.php on line 31
+[02-Dec-2024 16:12:14 Asia/Kolkata] PHP Warning:  Undefined variable $staff_id in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/dashboard.php on line 36
+[02-Dec-2024 16:12:14 Asia/Kolkata] PHP Warning:  Undefined variable $staff_id in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/dashboard.php on line 41
+[02-Dec-2024 16:12:14 Asia/Kolkata] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/dashboard.php:23) in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/header.php on line 3
+[02-Dec-2024 16:12:14 Asia/Kolkata] PHP Warning:  Undefined array key "project_id" in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/header.php on line 4
+[02-Dec-2024 16:12:14 Asia/Kolkata] PHP Warning:  Undefined variable $staff_id in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/header.php on line 122
+[02-Dec-2024 16:12:14 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'Sourcing_Manager) AND Project.status='1'' at line 1 in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/header.php:123
+Stack trace:
+#0 /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/header.php(123): mysqli_query(Object(mysqli), 'SELECT * FROM P...')
+#1 /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/dashboard.php(90): include('/home4/realgblm...')
+#2 {main}
+  thrown in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/header.php on line 123
+[02-Dec-2024 16:13:43 Asia/Kolkata] PHP Warning:  Undefined array key "id" in /home4/realgblm/propprime.realgrow.in/demo/SourcingManager/dashboard.php on line 178
+[15-Jul-2025 16:57:56 Asia/Kolkata] PHP Warning:  Undefined array key "cp" in /home4/csismxq9/crm.realgrow.in/SourcingManager/BookedList.php on line 16
+[15-Jul-2025 16:58:37 Asia/Kolkata] PHP Warning:  Undefined variable $srcid in /home4/csismxq9/crm.realgrow.in/SourcingManager/tagging.php on line 419
+[15-Jul-2025 16:58:37 Asia/Kolkata] PHP Warning:  Undefined variable $cpemail in /home4/csismxq9/crm.realgrow.in/SourcingManager/tagging.php on line 420
+[15-Jul-2025 16:58:43 Asia/Kolkata] PHP Warning:  Undefined array key "usname" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 10
+[15-Jul-2025 06:29:23 America/Chicago] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home4/csismxq9/crm.realgrow.in/db.php on line 2
+[15-Jul-2025 17:00:11 Asia/Kolkata] PHP Warning:  Undefined variable $srcid in /home4/csismxq9/crm.realgrow.in/SourcingManager/tagging.php on line 419
+[15-Jul-2025 17:00:11 Asia/Kolkata] PHP Warning:  Undefined variable $cpemail in /home4/csismxq9/crm.realgrow.in/SourcingManager/tagging.php on line 420
+[15-Jul-2025 17:00:16 Asia/Kolkata] PHP Warning:  Undefined array key "usname" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 10
+[15-Jul-2025 17:00:16 Asia/Kolkata] PHP Warning:  Undefined array key "usname" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 10
+[15-Jul-2025 17:00:26 Asia/Kolkata] PHP Warning:  Undefined variable $srcid in /home4/csismxq9/crm.realgrow.in/SourcingManager/tagging.php on line 419
+[15-Jul-2025 17:00:26 Asia/Kolkata] PHP Warning:  Undefined variable $cpemail in /home4/csismxq9/crm.realgrow.in/SourcingManager/tagging.php on line 420
+[15-Jul-2025 18:13:22 Asia/Kolkata] PHP Warning:  Undefined variable $image in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 121
+[15-Jul-2025 18:13:22 Asia/Kolkata] PHP Warning:  Undefined variable $name in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 129
+[15-Jul-2025 18:13:22 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 137
+[15-Jul-2025 18:13:22 Asia/Kolkata] PHP Warning:  Undefined variable $email in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 143
+[15-Jul-2025 18:13:22 Asia/Kolkata] PHP Warning:  Undefined variable $company in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 149
+[15-Jul-2025 18:13:22 Asia/Kolkata] PHP Warning:  Undefined variable $rera1 in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 155
+[15-Jul-2025 18:13:22 Asia/Kolkata] PHP Warning:  Undefined variable $gst1 in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 170
+[15-Jul-2025 18:13:22 Asia/Kolkata] PHP Warning:  Undefined variable $aadhar_no1 in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 185
+[15-Jul-2025 18:13:22 Asia/Kolkata] PHP Warning:  Undefined variable $pan_no1 in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 200
+[15-Jul-2025 18:13:22 Asia/Kolkata] PHP Warning:  Undefined variable $bankacc1 in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 215
+[15-Jul-2025 18:13:22 Asia/Kolkata] PHP Warning:  Undefined variable $name in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 229
+[15-Jul-2025 18:13:22 Asia/Kolkata] PHP Warning:  Undefined variable $pass1 in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 249
+[15-Jul-2025 18:13:35 Asia/Kolkata] PHP Warning:  Undefined array key "num" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 9
+[15-Jul-2025 18:13:35 Asia/Kolkata] PHP Warning:  Undefined array key "project" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 10
+[15-Jul-2025 18:13:35 Asia/Kolkata] PHP Warning:  Undefined array key "num" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 9
+[15-Jul-2025 18:13:35 Asia/Kolkata] PHP Warning:  Undefined array key "project" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 10
+[15-Jul-2025 18:13:35 Asia/Kolkata] PHP Warning:  Undefined array key "num" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 9
+[15-Jul-2025 18:13:35 Asia/Kolkata] PHP Warning:  Undefined array key "project" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 10
+[15-Jul-2025 18:13:35 Asia/Kolkata] PHP Warning:  Undefined array key "num" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 9
+[15-Jul-2025 18:13:35 Asia/Kolkata] PHP Warning:  Undefined array key "project" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 10
+[15-Jul-2025 18:13:43 Asia/Kolkata] PHP Warning:  Undefined variable $backacc in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_MasterDB.php on line 58
+[15-Jul-2025 18:13:43 Asia/Kolkata] PHP Warning:  Undefined variable $src_id in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_MasterDB.php on line 59
+[15-Jul-2025 18:13:45 Asia/Kolkata] PHP Warning:  Undefined variable $image in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 121
+[15-Jul-2025 18:13:45 Asia/Kolkata] PHP Warning:  Undefined variable $name in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 129
+[15-Jul-2025 18:13:45 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 137
+[15-Jul-2025 18:13:45 Asia/Kolkata] PHP Warning:  Undefined variable $email in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 143
+[15-Jul-2025 18:13:45 Asia/Kolkata] PHP Warning:  Undefined variable $company in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 149
+[15-Jul-2025 18:13:45 Asia/Kolkata] PHP Warning:  Undefined variable $rera1 in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 155
+[15-Jul-2025 18:13:45 Asia/Kolkata] PHP Warning:  Undefined variable $gst1 in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 170
+[15-Jul-2025 18:13:45 Asia/Kolkata] PHP Warning:  Undefined variable $aadhar_no1 in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 185
+[15-Jul-2025 18:13:45 Asia/Kolkata] PHP Warning:  Undefined variable $pan_no1 in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 200
+[15-Jul-2025 18:13:45 Asia/Kolkata] PHP Warning:  Undefined variable $bankacc1 in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 215
+[15-Jul-2025 18:13:45 Asia/Kolkata] PHP Warning:  Undefined variable $name in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 229
+[15-Jul-2025 18:13:45 Asia/Kolkata] PHP Warning:  Undefined variable $pass1 in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 249
+[15-Jul-2025 18:13:46 Asia/Kolkata] PHP Warning:  Undefined array key "id" in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Excel.php on line 15
+[15-Jul-2025 18:13:53 Asia/Kolkata] PHP Warning:  Undefined variable $name in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 96
+[15-Jul-2025 18:13:53 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 104
+[15-Jul-2025 18:13:53 Asia/Kolkata] PHP Warning:  Undefined variable $email in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 110
+[15-Jul-2025 18:13:53 Asia/Kolkata] PHP Warning:  Undefined variable $company in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 116
+[15-Jul-2025 18:13:53 Asia/Kolkata] PHP Warning:  Undefined variable $rera in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 122
+[15-Jul-2025 18:13:53 Asia/Kolkata] PHP Warning:  Undefined variable $gst in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 128
+[15-Jul-2025 18:13:53 Asia/Kolkata] PHP Warning:  Undefined variable $aadhar_no in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 134
+[15-Jul-2025 18:13:53 Asia/Kolkata] PHP Warning:  Undefined variable $pan_no in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 140
+[15-Jul-2025 18:13:53 Asia/Kolkata] PHP Warning:  Undefined variable $shop_img in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 147
+[15-Jul-2025 18:13:58 Asia/Kolkata] PHP Warning:  Undefined variable $name in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 96
+[15-Jul-2025 18:13:58 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 104
+[15-Jul-2025 18:13:58 Asia/Kolkata] PHP Warning:  Undefined variable $email in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 110
+[15-Jul-2025 18:13:58 Asia/Kolkata] PHP Warning:  Undefined variable $company in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 116
+[15-Jul-2025 18:13:58 Asia/Kolkata] PHP Warning:  Undefined variable $rera in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 122
+[15-Jul-2025 18:13:58 Asia/Kolkata] PHP Warning:  Undefined variable $gst in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 128
+[15-Jul-2025 18:13:58 Asia/Kolkata] PHP Warning:  Undefined variable $aadhar_no in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 134
+[15-Jul-2025 18:13:58 Asia/Kolkata] PHP Warning:  Undefined variable $pan_no in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 140
+[15-Jul-2025 18:13:58 Asia/Kolkata] PHP Warning:  Undefined variable $shop_img in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 147
+[15-Jul-2025 18:14:04 Asia/Kolkata] PHP Warning:  Undefined array key "name" in /home4/csismxq9/crm.realgrow.in/SourcingManager/TelecallerData.php on line 16
+[15-Jul-2025 18:14:04 Asia/Kolkata] PHP Warning:  Undefined array key "id" in /home4/csismxq9/crm.realgrow.in/SourcingManager/TelecallerData.php on line 19
+[15-Jul-2025 18:14:10 Asia/Kolkata] PHP Warning:  Undefined array key "name" in /home4/csismxq9/crm.realgrow.in/SourcingManager/TelecallerDataList.php on line 16
+[15-Jul-2025 18:14:10 Asia/Kolkata] PHP Warning:  Undefined array key "cont" in /home4/csismxq9/crm.realgrow.in/SourcingManager/TelecallerDataList.php on line 26
+[15-Jul-2025 18:14:10 Asia/Kolkata] PHP Warning:  Undefined array key "descr" in /home4/csismxq9/crm.realgrow.in/SourcingManager/TelecallerDataList.php on line 27
+[15-Jul-2025 18:14:15 Asia/Kolkata] PHP Warning:  Undefined array key "name" in /home4/csismxq9/crm.realgrow.in/SourcingManager/TelecallerDataList.php on line 16
+[15-Jul-2025 18:14:20 Asia/Kolkata] PHP Warning:  Undefined array key "name" in /home4/csismxq9/crm.realgrow.in/SourcingManager/TelecallerDataList.php on line 16
+[15-Jul-2025 18:14:22 Asia/Kolkata] PHP Warning:  Undefined array key "name" in /home4/csismxq9/crm.realgrow.in/SourcingManager/TelecallerDataList.php on line 16
+[15-Jul-2025 18:14:25 Asia/Kolkata] PHP Warning:  Undefined array key "name" in /home4/csismxq9/crm.realgrow.in/SourcingManager/TelecallerDataList.php on line 16
+[15-Jul-2025 18:14:47 Asia/Kolkata] PHP Warning:  Undefined variable $srcid in /home4/csismxq9/crm.realgrow.in/SourcingManager/tagging.php on line 419
+[15-Jul-2025 18:14:47 Asia/Kolkata] PHP Warning:  Undefined variable $cpemail in /home4/csismxq9/crm.realgrow.in/SourcingManager/tagging.php on line 420
+[15-Jul-2025 18:14:50 Asia/Kolkata] PHP Warning:  Undefined array key "usname" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 11
+[15-Jul-2025 18:14:50 Asia/Kolkata] PHP Warning:  Undefined array key "usname" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 11
+[15-Jul-2025 18:15:22 Asia/Kolkata] PHP Warning:  Undefined variable $srcid in /home4/csismxq9/crm.realgrow.in/SourcingManager/tagging.php on line 419
+[15-Jul-2025 18:15:22 Asia/Kolkata] PHP Warning:  Undefined variable $cpemail in /home4/csismxq9/crm.realgrow.in/SourcingManager/tagging.php on line 420
+[15-Dec-2025 12:45:17 Asia/Kolkata] PHP Warning:  Undefined variable $srcid in /home4/csismxq9/crm.realgrow.in/SourcingManager/tagging.php on line 419
+[15-Dec-2025 12:45:17 Asia/Kolkata] PHP Warning:  Undefined variable $cpemail in /home4/csismxq9/crm.realgrow.in/SourcingManager/tagging.php on line 420
+[15-Dec-2025 12:45:25 Asia/Kolkata] PHP Warning:  Undefined array key "usname" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 11
+[15-Dec-2025 12:45:47 Asia/Kolkata] PHP Warning:  Undefined variable $image in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 121
+[15-Dec-2025 12:45:47 Asia/Kolkata] PHP Warning:  Undefined variable $name in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 129
+[15-Dec-2025 12:45:47 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 137
+[15-Dec-2025 12:45:47 Asia/Kolkata] PHP Warning:  Undefined variable $email in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 143
+[15-Dec-2025 12:45:47 Asia/Kolkata] PHP Warning:  Undefined variable $company in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 149
+[15-Dec-2025 12:45:47 Asia/Kolkata] PHP Warning:  Undefined variable $rera1 in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 155
+[15-Dec-2025 12:45:47 Asia/Kolkata] PHP Warning:  Undefined variable $gst1 in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 170
+[15-Dec-2025 12:45:47 Asia/Kolkata] PHP Warning:  Undefined variable $aadhar_no1 in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 185
+[15-Dec-2025 12:45:47 Asia/Kolkata] PHP Warning:  Undefined variable $pan_no1 in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 200
+[15-Dec-2025 12:45:47 Asia/Kolkata] PHP Warning:  Undefined variable $bankacc1 in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 215
+[15-Dec-2025 12:45:47 Asia/Kolkata] PHP Warning:  Undefined variable $name in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 229
+[15-Dec-2025 12:45:47 Asia/Kolkata] PHP Warning:  Undefined variable $pass1 in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Master.php on line 249
+[15-Dec-2025 12:45:49 Asia/Kolkata] PHP Warning:  Undefined array key "id" in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Excel.php on line 15
+[15-Dec-2025 12:45:54 Asia/Kolkata] PHP Warning:  Undefined variable $name in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 96
+[15-Dec-2025 12:45:54 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 104
+[15-Dec-2025 12:45:54 Asia/Kolkata] PHP Warning:  Undefined variable $email in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 110
+[15-Dec-2025 12:45:54 Asia/Kolkata] PHP Warning:  Undefined variable $company in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 116
+[15-Dec-2025 12:45:54 Asia/Kolkata] PHP Warning:  Undefined variable $rera in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 122
+[15-Dec-2025 12:45:54 Asia/Kolkata] PHP Warning:  Undefined variable $gst in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 128
+[15-Dec-2025 12:45:54 Asia/Kolkata] PHP Warning:  Undefined variable $aadhar_no in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 134
+[15-Dec-2025 12:45:54 Asia/Kolkata] PHP Warning:  Undefined variable $pan_no in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 140
+[15-Dec-2025 12:45:54 Asia/Kolkata] PHP Warning:  Undefined variable $shop_img in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 147
+[15-Dec-2025 12:46:10 Asia/Kolkata] PHP Warning:  Undefined variable $name in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 96
+[15-Dec-2025 12:46:10 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 104
+[15-Dec-2025 12:46:10 Asia/Kolkata] PHP Warning:  Undefined variable $email in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 110
+[15-Dec-2025 12:46:10 Asia/Kolkata] PHP Warning:  Undefined variable $company in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 116
+[15-Dec-2025 12:46:10 Asia/Kolkata] PHP Warning:  Undefined variable $rera in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 122
+[15-Dec-2025 12:46:10 Asia/Kolkata] PHP Warning:  Undefined variable $gst in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 128
+[15-Dec-2025 12:46:10 Asia/Kolkata] PHP Warning:  Undefined variable $aadhar_no in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 134
+[15-Dec-2025 12:46:10 Asia/Kolkata] PHP Warning:  Undefined variable $pan_no in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 140
+[15-Dec-2025 12:46:10 Asia/Kolkata] PHP Warning:  Undefined variable $shop_img in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 147
+[15-Dec-2025 12:46:26 Asia/Kolkata] PHP Warning:  Undefined variable $name in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 96
+[15-Dec-2025 12:46:26 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 104
+[15-Dec-2025 12:46:26 Asia/Kolkata] PHP Warning:  Undefined variable $email in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 110
+[15-Dec-2025 12:46:26 Asia/Kolkata] PHP Warning:  Undefined variable $company in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 116
+[15-Dec-2025 12:46:26 Asia/Kolkata] PHP Warning:  Undefined variable $rera in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 122
+[15-Dec-2025 12:46:26 Asia/Kolkata] PHP Warning:  Undefined variable $gst in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 128
+[15-Dec-2025 12:46:26 Asia/Kolkata] PHP Warning:  Undefined variable $aadhar_no in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 134
+[15-Dec-2025 12:46:26 Asia/Kolkata] PHP Warning:  Undefined variable $pan_no in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 140
+[15-Dec-2025 12:46:26 Asia/Kolkata] PHP Warning:  Undefined variable $shop_img in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 147
+[15-Dec-2025 12:46:38 Asia/Kolkata] PHP Warning:  Undefined array key "name" in /home4/csismxq9/crm.realgrow.in/SourcingManager/TelecallerData.php on line 16
+[15-Dec-2025 12:46:38 Asia/Kolkata] PHP Warning:  Undefined array key "id" in /home4/csismxq9/crm.realgrow.in/SourcingManager/TelecallerData.php on line 19
+[15-Dec-2025 12:46:46 Asia/Kolkata] PHP Warning:  Undefined array key "name" in /home4/csismxq9/crm.realgrow.in/SourcingManager/TelecallerDataList.php on line 16
+[15-Dec-2025 12:46:46 Asia/Kolkata] PHP Warning:  Undefined array key "cont" in /home4/csismxq9/crm.realgrow.in/SourcingManager/TelecallerDataList.php on line 26
+[15-Dec-2025 12:46:46 Asia/Kolkata] PHP Warning:  Undefined array key "descr" in /home4/csismxq9/crm.realgrow.in/SourcingManager/TelecallerDataList.php on line 27
+[15-Dec-2025 13:24:58 Asia/Kolkata] PHP Warning:  Undefined variable $name in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 96
+[15-Dec-2025 13:24:58 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 104
+[15-Dec-2025 13:24:58 Asia/Kolkata] PHP Warning:  Undefined variable $email in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 110
+[15-Dec-2025 13:24:58 Asia/Kolkata] PHP Warning:  Undefined variable $company in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 116
+[15-Dec-2025 13:24:58 Asia/Kolkata] PHP Warning:  Undefined variable $rera in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 122
+[15-Dec-2025 13:24:58 Asia/Kolkata] PHP Warning:  Undefined variable $gst in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 128
+[15-Dec-2025 13:24:58 Asia/Kolkata] PHP Warning:  Undefined variable $aadhar_no in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 134
+[15-Dec-2025 13:24:58 Asia/Kolkata] PHP Warning:  Undefined variable $pan_no in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 140
+[15-Dec-2025 13:24:58 Asia/Kolkata] PHP Warning:  Undefined variable $shop_img in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 147
+[15-Dec-2025 13:25:18 Asia/Kolkata] PHP Warning:  Undefined variable $name in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 96
+[15-Dec-2025 13:25:18 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 104
+[15-Dec-2025 13:25:18 Asia/Kolkata] PHP Warning:  Undefined variable $email in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 110
+[15-Dec-2025 13:25:18 Asia/Kolkata] PHP Warning:  Undefined variable $company in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 116
+[15-Dec-2025 13:25:18 Asia/Kolkata] PHP Warning:  Undefined variable $rera in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 122
+[15-Dec-2025 13:25:18 Asia/Kolkata] PHP Warning:  Undefined variable $gst in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 128
+[15-Dec-2025 13:25:18 Asia/Kolkata] PHP Warning:  Undefined variable $aadhar_no in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 134
+[15-Dec-2025 13:25:18 Asia/Kolkata] PHP Warning:  Undefined variable $pan_no in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 140
+[15-Dec-2025 13:25:18 Asia/Kolkata] PHP Warning:  Undefined variable $shop_img in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 147
+[15-Dec-2025 13:25:31 Asia/Kolkata] PHP Warning:  Undefined array key "num" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 9
+[15-Dec-2025 13:25:31 Asia/Kolkata] PHP Warning:  Undefined array key "project" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 10
+[15-Dec-2025 13:25:32 Asia/Kolkata] PHP Warning:  Undefined array key "num" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 9
+[15-Dec-2025 13:25:32 Asia/Kolkata] PHP Warning:  Undefined array key "project" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 10
+[15-Dec-2025 13:25:32 Asia/Kolkata] PHP Warning:  Undefined array key "num" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 9
+[15-Dec-2025 13:25:32 Asia/Kolkata] PHP Warning:  Undefined array key "project" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 10
+[15-Dec-2025 13:25:32 Asia/Kolkata] PHP Warning:  Undefined array key "num" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 9
+[15-Dec-2025 13:25:32 Asia/Kolkata] PHP Warning:  Undefined array key "project" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 10
+[15-Dec-2025 13:25:32 Asia/Kolkata] PHP Warning:  Undefined array key "num" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 9
+[15-Dec-2025 13:25:32 Asia/Kolkata] PHP Warning:  Undefined array key "project" in /home4/csismxq9/crm.realgrow.in/SourcingManager/getdata.php on line 10
+[15-Dec-2025 13:25:35 Asia/Kolkata] PHP Warning:  Undefined array key "date0" in /home4/csismxq9/crm.realgrow.in/SourcingManager/Updatecpmeet.php on line 11
+[15-Dec-2025 13:25:37 Asia/Kolkata] PHP Warning:  Undefined variable $name in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 96
+[15-Dec-2025 13:25:37 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 104
+[15-Dec-2025 13:25:37 Asia/Kolkata] PHP Warning:  Undefined variable $email in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 110
+[15-Dec-2025 13:25:37 Asia/Kolkata] PHP Warning:  Undefined variable $company in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 116
+[15-Dec-2025 13:25:37 Asia/Kolkata] PHP Warning:  Undefined variable $rera in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 122
+[15-Dec-2025 13:25:37 Asia/Kolkata] PHP Warning:  Undefined variable $gst in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 128
+[15-Dec-2025 13:25:37 Asia/Kolkata] PHP Warning:  Undefined variable $aadhar_no in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 134
+[15-Dec-2025 13:25:37 Asia/Kolkata] PHP Warning:  Undefined variable $pan_no in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 140
+[15-Dec-2025 13:25:37 Asia/Kolkata] PHP Warning:  Undefined variable $shop_img in /home4/csismxq9/crm.realgrow.in/SourcingManager/CP_Meet.php on line 147

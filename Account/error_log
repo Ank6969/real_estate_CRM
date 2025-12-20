@@ -1,0 +1,41 @@
+[02-Dec-2024 16:25:57 Asia/Kolkata] PHP Warning:  Undefined variable $totalreceived in /home4/realgblm/propprime.realgrow.in/demo/Account/dashboard.php on line 49
+[02-Dec-2024 16:25:57 Asia/Kolkata] PHP Warning:  Undefined variable $project_image in /home4/realgblm/propprime.realgrow.in/demo/Account/dashboard.php on line 290
+[02-Dec-2024 16:35:36 Asia/Kolkata] PHP Warning:  Undefined variable $building in /home4/realgblm/propprime.realgrow.in/demo/Account/inventorymanage.php on line 159
+[01-Jan-2025 13:58:22 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:58:22 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:58:22 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:58:22 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Account/getamount.php(2): include('/home4/realgblm...')
+#2 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[01-Jan-2025 13:58:54 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:58:54 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:58:54 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:58:54 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Account/getamount.php(2): include('/home4/realgblm...')
+#2 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[12-Nov-2025 10:59:11 Asia/Kolkata] PHP Warning:  Undefined variable $totalreceived in /home4/csismxq9/crm.realgrow.in/Account/dashboard.php on line 49
+[12-Nov-2025 11:00:24 Asia/Kolkata] PHP Warning:  Undefined variable $building in /home4/csismxq9/crm.realgrow.in/Account/inventorymanage.php on line 159
+[12-Nov-2025 11:00:35 Asia/Kolkata] PHP Warning:  Undefined variable $pack2 in /home4/csismxq9/crm.realgrow.in/Account/inventoryreport.php on line 237
+[12-Nov-2025 11:00:35 Asia/Kolkata] PHP Warning:  Undefined variable $pack2 in /home4/csismxq9/crm.realgrow.in/Account/inventoryreport.php on line 237
+[12-Nov-2025 11:00:35 Asia/Kolkata] PHP Warning:  Undefined variable $pack2 in /home4/csismxq9/crm.realgrow.in/Account/inventoryreport.php on line 237
+[12-Nov-2025 11:00:35 Asia/Kolkata] PHP Warning:  Undefined variable $pack2 in /home4/csismxq9/crm.realgrow.in/Account/inventoryreport.php on line 237
+[12-Nov-2025 11:00:35 Asia/Kolkata] PHP Warning:  Undefined variable $pack2 in /home4/csismxq9/crm.realgrow.in/Account/inventoryreport.php on line 237
+[12-Nov-2025 11:00:35 Asia/Kolkata] PHP Warning:  Undefined variable $pack2 in /home4/csismxq9/crm.realgrow.in/Account/inventoryreport.php on line 237
+[12-Nov-2025 11:00:35 Asia/Kolkata] PHP Warning:  Undefined variable $pack2 in /home4/csismxq9/crm.realgrow.in/Account/inventoryreport.php on line 237
+[12-Nov-2025 11:03:08 Asia/Kolkata] PHP Warning:  Undefined variable $totalreceived in /home4/csismxq9/crm.realgrow.in/Account/dashboard.php on line 49
+[12-Nov-2025 11:03:26 Asia/Kolkata] PHP Warning:  Undefined variable $totalreceived in /home4/csismxq9/crm.realgrow.in/Account/dashboard.php on line 49
+[19-Nov-2025 12:36:39 Asia/Kolkata] PHP Warning:  Undefined variable $totalreceived in /home4/csismxq9/crm.realgrow.in/Account/dashboard.php on line 49
+[19-Nov-2025 12:39:24 Asia/Kolkata] PHP Warning:  Undefined variable $totalreceived in /home4/csismxq9/crm.realgrow.in/Account/dashboard.php on line 49
+[19-Nov-2025 12:41:08 Asia/Kolkata] PHP Warning:  Undefined variable $totalreceived in /home4/csismxq9/crm.realgrow.in/Account/dashboard.php on line 49
+[15-Dec-2025 11:54:17 Asia/Kolkata] PHP Warning:  Undefined variable $totalreceived in /home4/csismxq9/crm.realgrow.in/Account/dashboard.php on line 49
+[15-Dec-2025 11:54:35 Asia/Kolkata] PHP Warning:  Undefined variable $building in /home4/csismxq9/crm.realgrow.in/Account/inventorymanage.php on line 159
+[15-Dec-2025 11:54:37 Asia/Kolkata] PHP Warning:  Undefined variable $building in /home4/csismxq9/crm.realgrow.in/Account/inventorymanage.php on line 159
+[15-Dec-2025 11:54:40 Asia/Kolkata] PHP Warning:  Undefined variable $building in /home4/csismxq9/crm.realgrow.in/Account/inventorymanage.php on line 159
+[15-Dec-2025 11:54:42 Asia/Kolkata] PHP Warning:  Undefined variable $totalreceived in /home4/csismxq9/crm.realgrow.in/Account/dashboard.php on line 49
+[15-Dec-2025 11:57:45 Asia/Kolkata] PHP Warning:  Undefined variable $totalreceived in /home4/csismxq9/crm.realgrow.in/Account/dashboard.php on line 49

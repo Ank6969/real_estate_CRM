@@ -1,0 +1,351 @@
+[01-Jan-2025 13:57:55 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:55 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:55 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:57:55 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:55 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:55 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:57:55 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/getdata.php(5): include('/home4/realgblm...')
+#2 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/getdata.php(26): ajaxvalid->formValidate()
+#3 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[01-Jan-2025 13:57:55 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/notification.php(5): include('/home4/realgblm...')
+#2 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/notification.php(28): ajaxvalid->formValidate()
+#3 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[01-Jan-2025 13:57:55 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:55 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:55 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:57:55 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:55 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/notification1.php(5): include('/home4/realgblm...')
+#2 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/notification1.php(28): ajaxvalid->formValidate()
+#3 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[01-Jan-2025 13:57:55 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:55 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:57:55 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/getdatatele.php(5): include('/home4/realgblm...')
+#2 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/getdatatele.php(26): ajaxvalid->formValidate()
+#3 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[01-Jan-2025 13:57:56 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:56 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:56 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:56 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:56 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:57:56 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:57:56 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/notification.php(5): include('/home4/realgblm...')
+#2 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/notification.php(28): ajaxvalid->formValidate()
+#3 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[01-Jan-2025 13:57:56 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/getdata.php(5): include('/home4/realgblm...')
+#2 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/getdata.php(26): ajaxvalid->formValidate()
+#3 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[01-Jan-2025 13:57:56 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:56 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:56 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:57:56 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:56 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:56 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:57:56 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/getdatatele.php(5): include('/home4/realgblm...')
+#2 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/getdatatele.php(26): ajaxvalid->formValidate()
+#3 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[01-Jan-2025 13:57:56 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/notification1.php(5): include('/home4/realgblm...')
+#2 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/notification1.php(28): ajaxvalid->formValidate()
+#3 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[01-Jan-2025 13:57:57 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:57 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:57 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:57:57 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/notification1.php(5): include('/home4/realgblm...')
+#2 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/notification1.php(28): ajaxvalid->formValidate()
+#3 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[01-Jan-2025 13:57:57 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:57 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:57 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:57:57 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:57 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:57 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:57:57 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/notification.php(5): include('/home4/realgblm...')
+#2 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/notification.php(28): ajaxvalid->formValidate()
+#3 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[01-Jan-2025 13:57:57 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/getdata.php(5): include('/home4/realgblm...')
+#2 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/getdata.php(26): ajaxvalid->formValidate()
+#3 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[01-Jan-2025 13:57:57 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:57 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:57 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:57:57 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/getdatatele.php(5): include('/home4/realgblm...')
+#2 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/getdatatele.php(26): ajaxvalid->formValidate()
+#3 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[01-Jan-2025 13:57:58 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:58 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:58 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:57:58 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/notification.php(5): include('/home4/realgblm...')
+#2 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/notification.php(28): ajaxvalid->formValidate()
+#3 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[01-Jan-2025 13:57:58 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:58 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:58 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:58 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:58 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:57:58 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:57:58 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/getdatatele.php(5): include('/home4/realgblm...')
+#2 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/getdatatele.php(26): ajaxvalid->formValidate()
+#3 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[01-Jan-2025 13:57:58 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/getdata.php(5): include('/home4/realgblm...')
+#2 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/getdata.php(26): ajaxvalid->formValidate()
+#3 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[01-Jan-2025 13:57:58 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:58 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:58 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:57:58 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/notification1.php(5): include('/home4/realgblm...')
+#2 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/notification1.php(28): ajaxvalid->formValidate()
+#3 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[01-Jan-2025 13:57:59 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:59 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:59 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:57:59 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:59 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:59 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:57:59 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:59 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:59 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:57:59 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/getdatatele.php(5): include('/home4/realgblm...')
+#2 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/getdatatele.php(26): ajaxvalid->formValidate()
+#3 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[01-Jan-2025 13:57:59 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/notification1.php(5): include('/home4/realgblm...')
+#2 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/notification1.php(28): ajaxvalid->formValidate()
+#3 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[01-Jan-2025 13:57:59 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/getdata.php(5): include('/home4/realgblm...')
+#2 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/getdata.php(26): ajaxvalid->formValidate()
+#3 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[01-Jan-2025 13:57:59 Asia/Kolkata] PHP Warning:  Undefined global variable $_SESSION in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:59 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 13
+[01-Jan-2025 13:57:59 Asia/Kolkata] PHP Warning:  Undefined variable $uniqueid in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 17
+[01-Jan-2025 13:57:59 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /home4/realgblm/rohit.csismgroup.co.in/db.php:27
+Stack trace:
+#0 /home4/realgblm/rohit.csismgroup.co.in/db.php(27): mysqli_connect('localhost', '', '', '')
+#1 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/notification.php(5): include('/home4/realgblm...')
+#2 /home4/realgblm/rohit.csismgroup.co.in/Receptionist/notification.php(28): ajaxvalid->formValidate()
+#3 {main}
+  thrown in /home4/realgblm/rohit.csismgroup.co.in/db.php on line 27
+[02-May-2025 17:35:45 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[13-May-2025 18:24:02 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[13-May-2025 18:24:24 Asia/Kolkata] PHP Warning:  Undefined variable $cpid1 in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform_back.php on line 55
+[13-May-2025 18:24:24 Asia/Kolkata] PHP Warning:  Undefined variable $cpid1 in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform_back.php on line 65
+[13-May-2025 18:24:27 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[13-May-2025 18:25:59 Asia/Kolkata] PHP Warning:  Undefined array key "nationality" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 111
+[13-May-2025 18:25:59 Asia/Kolkata] PHP Warning:  Undefined array key "visitdesc" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 122
+[13-May-2025 18:25:59 Asia/Kolkata] PHP Warning:  Undefined variable $expire in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[13-May-2025 18:25:59 Asia/Kolkata] PHP Warning:  Undefined array key 1 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[13-May-2025 18:25:59 Asia/Kolkata] PHP Warning:  Undefined array key 2 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[13-May-2025 18:25:59 Asia/Kolkata] PHP Warning:  Undefined variable $cloname in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 149
+[13-May-2025 18:26:03 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[13-May-2025 18:26:15 Asia/Kolkata] PHP Warning:  Undefined array key "nationality" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 111
+[13-May-2025 18:26:15 Asia/Kolkata] PHP Warning:  Undefined array key "visitdesc" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 122
+[13-May-2025 18:26:15 Asia/Kolkata] PHP Warning:  Undefined variable $expire in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[13-May-2025 18:26:15 Asia/Kolkata] PHP Warning:  Undefined array key 1 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[13-May-2025 18:26:15 Asia/Kolkata] PHP Warning:  Undefined array key 2 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[13-May-2025 18:26:15 Asia/Kolkata] PHP Warning:  Undefined variable $cloname in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 149
+[13-May-2025 18:26:20 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[13-May-2025 18:26:40 Asia/Kolkata] PHP Warning:  Undefined array key "id" in /home4/csismxq9/crm.realgrow.in/Receptionist/dashboard.php on line 612
+[08-Jul-2025 16:06:44 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[15-Jul-2025 15:50:22 Asia/Kolkata] PHP Warning:  Undefined array key "address" in /home4/csismxq9/crm.realgrow.in/Receptionist/Edit_profile.php on line 20
+[15-Jul-2025 15:50:37 Asia/Kolkata] PHP Warning:  Undefined array key "id" in /home4/csismxq9/crm.realgrow.in/Receptionist/dashboard.php on line 612
+[15-Jul-2025 15:50:38 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[15-Jul-2025 15:51:49 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[15-Jul-2025 15:52:33 Asia/Kolkata] PHP Warning:  Undefined variable $cpid1 in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform_back.php on line 55
+[15-Jul-2025 15:52:33 Asia/Kolkata] PHP Warning:  Undefined variable $cpid1 in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform_back.php on line 65
+[15-Jul-2025 05:22:39 America/Chicago] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home4/csismxq9/crm.realgrow.in/db.php on line 2
+[15-Jul-2025 15:52:53 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[15-Jul-2025 15:52:56 Asia/Kolkata] PHP Warning:  Undefined array key "id" in /home4/csismxq9/crm.realgrow.in/Receptionist/dashboard.php on line 612
+[15-Jul-2025 15:56:30 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[15-Jul-2025 15:56:46 Asia/Kolkata] PHP Warning:  Undefined variable $cpid1 in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform_back.php on line 55
+[15-Jul-2025 15:56:46 Asia/Kolkata] PHP Warning:  Undefined variable $cpid1 in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform_back.php on line 65
+[15-Jul-2025 05:26:49 America/Chicago] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home4/csismxq9/crm.realgrow.in/db.php on line 2
+[15-Jul-2025 15:58:25 Asia/Kolkata] PHP Warning:  Undefined variable $cpid1 in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform_back.php on line 55
+[15-Jul-2025 15:58:25 Asia/Kolkata] PHP Warning:  Undefined variable $cpid1 in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform_back.php on line 65
+[15-Jul-2025 15:58:29 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[15-Jul-2025 15:58:32 Asia/Kolkata] PHP Warning:  Undefined array key "id" in /home4/csismxq9/crm.realgrow.in/Receptionist/dashboard.php on line 612
+[15-Jul-2025 15:58:39 Asia/Kolkata] PHP Warning:  Undefined array key "id" in /home4/csismxq9/crm.realgrow.in/Receptionist/dashboard.php on line 612
+[15-Jul-2025 15:58:59 Asia/Kolkata] PHP Warning:  Undefined array key "nationality" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 111
+[15-Jul-2025 15:58:59 Asia/Kolkata] PHP Warning:  Undefined array key "visitdesc" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 122
+[15-Jul-2025 15:58:59 Asia/Kolkata] PHP Warning:  Undefined variable $expire in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Jul-2025 15:58:59 Asia/Kolkata] PHP Warning:  Undefined array key 1 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Jul-2025 15:58:59 Asia/Kolkata] PHP Warning:  Undefined array key 2 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Jul-2025 15:58:59 Asia/Kolkata] PHP Warning:  Undefined array key "nationality" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 111
+[15-Jul-2025 15:58:59 Asia/Kolkata] PHP Warning:  Undefined array key "visitdesc" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 122
+[15-Jul-2025 15:58:59 Asia/Kolkata] PHP Warning:  Undefined variable $expire in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Jul-2025 15:58:59 Asia/Kolkata] PHP Warning:  Undefined array key 1 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Jul-2025 15:58:59 Asia/Kolkata] PHP Warning:  Undefined array key 2 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Jul-2025 15:58:59 Asia/Kolkata] PHP Warning:  Undefined array key "nationality" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 111
+[15-Jul-2025 15:58:59 Asia/Kolkata] PHP Warning:  Undefined array key "visitdesc" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 122
+[15-Jul-2025 15:58:59 Asia/Kolkata] PHP Warning:  Undefined variable $expire in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Jul-2025 15:58:59 Asia/Kolkata] PHP Warning:  Undefined array key 1 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Jul-2025 15:58:59 Asia/Kolkata] PHP Warning:  Undefined array key 2 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Jul-2025 15:58:59 Asia/Kolkata] PHP Warning:  Undefined array key "nationality" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 111
+[15-Jul-2025 15:58:59 Asia/Kolkata] PHP Warning:  Undefined array key "visitdesc" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 122
+[15-Jul-2025 15:58:59 Asia/Kolkata] PHP Warning:  Undefined variable $expire in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Jul-2025 15:58:59 Asia/Kolkata] PHP Warning:  Undefined array key 1 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Jul-2025 15:58:59 Asia/Kolkata] PHP Warning:  Undefined array key 2 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Jul-2025 15:59:15 Asia/Kolkata] PHP Warning:  Undefined array key "nationality" in /home4/csismxq9/crm.realgrow.in/Receptionist/newvisitor.php on line 122
+[15-Jul-2025 15:59:15 Asia/Kolkata] PHP Warning:  Undefined variable $expire in /home4/csismxq9/crm.realgrow.in/Receptionist/newvisitor.php on line 134
+[15-Jul-2025 15:59:15 Asia/Kolkata] PHP Warning:  Undefined array key 1 in /home4/csismxq9/crm.realgrow.in/Receptionist/newvisitor.php on line 134
+[15-Jul-2025 15:59:15 Asia/Kolkata] PHP Warning:  Undefined array key 2 in /home4/csismxq9/crm.realgrow.in/Receptionist/newvisitor.php on line 134
+[15-Jul-2025 15:59:15 Asia/Kolkata] PHP Warning:  Undefined array key "nationality" in /home4/csismxq9/crm.realgrow.in/Receptionist/newvisitor.php on line 122
+[15-Jul-2025 15:59:15 Asia/Kolkata] PHP Warning:  Undefined variable $expire in /home4/csismxq9/crm.realgrow.in/Receptionist/newvisitor.php on line 134
+[15-Jul-2025 15:59:15 Asia/Kolkata] PHP Warning:  Undefined array key 1 in /home4/csismxq9/crm.realgrow.in/Receptionist/newvisitor.php on line 134
+[15-Jul-2025 15:59:15 Asia/Kolkata] PHP Warning:  Undefined array key 2 in /home4/csismxq9/crm.realgrow.in/Receptionist/newvisitor.php on line 134
+[15-Jul-2025 15:59:15 Asia/Kolkata] PHP Warning:  Undefined array key "nationality" in /home4/csismxq9/crm.realgrow.in/Receptionist/newvisitor.php on line 122
+[15-Jul-2025 15:59:15 Asia/Kolkata] PHP Warning:  Undefined variable $expire in /home4/csismxq9/crm.realgrow.in/Receptionist/newvisitor.php on line 134
+[15-Jul-2025 15:59:15 Asia/Kolkata] PHP Warning:  Undefined array key 1 in /home4/csismxq9/crm.realgrow.in/Receptionist/newvisitor.php on line 134
+[15-Jul-2025 15:59:15 Asia/Kolkata] PHP Warning:  Undefined array key 2 in /home4/csismxq9/crm.realgrow.in/Receptionist/newvisitor.php on line 134
+[15-Jul-2025 15:59:15 Asia/Kolkata] PHP Warning:  Undefined array key "nationality" in /home4/csismxq9/crm.realgrow.in/Receptionist/newvisitor.php on line 122
+[15-Jul-2025 15:59:15 Asia/Kolkata] PHP Warning:  Undefined variable $expire in /home4/csismxq9/crm.realgrow.in/Receptionist/newvisitor.php on line 134
+[15-Jul-2025 15:59:15 Asia/Kolkata] PHP Warning:  Undefined array key 1 in /home4/csismxq9/crm.realgrow.in/Receptionist/newvisitor.php on line 134
+[15-Jul-2025 15:59:15 Asia/Kolkata] PHP Warning:  Undefined array key 2 in /home4/csismxq9/crm.realgrow.in/Receptionist/newvisitor.php on line 134
+[15-Jul-2025 16:02:01 Asia/Kolkata] PHP Warning:  Undefined array key "id" in /home4/csismxq9/crm.realgrow.in/Receptionist/dashboard.php on line 612
+[15-Jul-2025 16:37:55 Asia/Kolkata] PHP Warning:  Undefined array key "id" in /home4/csismxq9/crm.realgrow.in/Receptionist/dashboard.php on line 612
+[15-Jul-2025 18:29:27 Asia/Kolkata] PHP Warning:  Undefined variable $age in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform_back.php on line 48
+[15-Jul-2025 18:29:30 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[15-Jul-2025 18:29:33 Asia/Kolkata] PHP Warning:  Undefined array key "id" in /home4/csismxq9/crm.realgrow.in/Receptionist/dashboard.php on line 612
+[22-Aug-2025 13:20:58 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[09-Sep-2025 12:55:01 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[09-Sep-2025 12:57:02 Asia/Kolkata] PHP Warning:  Undefined variable $cpid1 in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform_back.php on line 55
+[09-Sep-2025 12:57:02 Asia/Kolkata] PHP Warning:  Undefined variable $cpid1 in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform_back.php on line 65
+[09-Sep-2025 12:57:53 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[12-Nov-2025 10:44:37 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[12-Nov-2025 10:45:05 Asia/Kolkata] PHP Warning:  Undefined variable $cpid1 in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform_back.php on line 55
+[12-Nov-2025 10:45:05 Asia/Kolkata] PHP Warning:  Undefined variable $cpid1 in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform_back.php on line 65
+[12-Nov-2025 10:45:08 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[12-Nov-2025 10:45:10 Asia/Kolkata] PHP Warning:  Undefined array key "id" in /home4/csismxq9/crm.realgrow.in/Receptionist/dashboard.php on line 612
+[19-Nov-2025 12:15:36 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[19-Nov-2025 12:15:38 Asia/Kolkata] PHP Warning:  Undefined array key "id" in /home4/csismxq9/crm.realgrow.in/Receptionist/dashboard.php on line 612
+[19-Nov-2025 12:15:41 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[19-Nov-2025 12:15:45 Asia/Kolkata] PHP Warning:  Undefined array key "nationality" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 111
+[19-Nov-2025 12:15:45 Asia/Kolkata] PHP Warning:  Undefined array key "visitdesc" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 122
+[19-Nov-2025 12:15:45 Asia/Kolkata] PHP Warning:  Undefined variable $expire in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[19-Nov-2025 12:15:45 Asia/Kolkata] PHP Warning:  Undefined array key 1 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[19-Nov-2025 12:15:45 Asia/Kolkata] PHP Warning:  Undefined array key 2 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[19-Nov-2025 12:15:45 Asia/Kolkata] PHP Warning:  Undefined variable $cloname in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 149
+[19-Nov-2025 12:15:45 Asia/Kolkata] PHP Warning:  Undefined array key "nationality" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 111
+[19-Nov-2025 12:15:45 Asia/Kolkata] PHP Warning:  Undefined array key "visitdesc" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 122
+[19-Nov-2025 12:15:45 Asia/Kolkata] PHP Warning:  Undefined variable $expire in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[19-Nov-2025 12:15:45 Asia/Kolkata] PHP Warning:  Undefined array key 1 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[19-Nov-2025 12:15:45 Asia/Kolkata] PHP Warning:  Undefined array key 2 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[19-Nov-2025 12:15:45 Asia/Kolkata] PHP Warning:  Undefined variable $cloname in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 149
+[19-Nov-2025 12:15:48 Asia/Kolkata] PHP Warning:  Undefined array key "id" in /home4/csismxq9/crm.realgrow.in/Receptionist/dashboard.php on line 612
+[19-Nov-2025 12:46:07 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[15-Dec-2025 11:58:21 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[15-Dec-2025 11:59:07 Asia/Kolkata] PHP Warning:  Undefined variable $cpid1 in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform_back.php on line 55
+[15-Dec-2025 11:59:07 Asia/Kolkata] PHP Warning:  Undefined variable $cpid1 in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform_back.php on line 65
+[15-Dec-2025 11:59:14 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[15-Dec-2025 11:59:18 Asia/Kolkata] PHP Warning:  Undefined array key "id" in /home4/csismxq9/crm.realgrow.in/Receptionist/dashboard.php on line 612
+[15-Dec-2025 11:59:22 Asia/Kolkata] PHP Warning:  Undefined array key "nationality" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 111
+[15-Dec-2025 11:59:22 Asia/Kolkata] PHP Warning:  Undefined array key "visitdesc" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 122
+[15-Dec-2025 11:59:22 Asia/Kolkata] PHP Warning:  Undefined variable $expire in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Dec-2025 11:59:22 Asia/Kolkata] PHP Warning:  Undefined array key 1 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Dec-2025 11:59:22 Asia/Kolkata] PHP Warning:  Undefined array key 2 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Dec-2025 11:59:22 Asia/Kolkata] PHP Warning:  Undefined array key "nationality" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 111
+[15-Dec-2025 11:59:22 Asia/Kolkata] PHP Warning:  Undefined array key "visitdesc" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 122
+[15-Dec-2025 11:59:22 Asia/Kolkata] PHP Warning:  Undefined variable $expire in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Dec-2025 11:59:22 Asia/Kolkata] PHP Warning:  Undefined array key 1 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Dec-2025 11:59:22 Asia/Kolkata] PHP Warning:  Undefined array key 2 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Dec-2025 11:59:22 Asia/Kolkata] PHP Warning:  Undefined array key "nationality" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 111
+[15-Dec-2025 11:59:22 Asia/Kolkata] PHP Warning:  Undefined array key "visitdesc" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 122
+[15-Dec-2025 11:59:22 Asia/Kolkata] PHP Warning:  Undefined variable $expire in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Dec-2025 11:59:22 Asia/Kolkata] PHP Warning:  Undefined array key 1 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Dec-2025 11:59:22 Asia/Kolkata] PHP Warning:  Undefined array key 2 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Dec-2025 11:59:30 Asia/Kolkata] PHP Warning:  Undefined array key "id" in /home4/csismxq9/crm.realgrow.in/Receptionist/dashboard.php on line 612
+[15-Dec-2025 12:29:27 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[15-Dec-2025 12:29:55 Asia/Kolkata] PHP Warning:  Undefined array key "nationality" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 111
+[15-Dec-2025 12:29:55 Asia/Kolkata] PHP Warning:  Undefined array key "visitdesc" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 122
+[15-Dec-2025 12:29:55 Asia/Kolkata] PHP Warning:  Undefined variable $expire in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Dec-2025 12:29:55 Asia/Kolkata] PHP Warning:  Undefined array key 1 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Dec-2025 12:29:55 Asia/Kolkata] PHP Warning:  Undefined array key 2 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Dec-2025 12:29:55 Asia/Kolkata] PHP Warning:  Undefined array key "nationality" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 111
+[15-Dec-2025 12:29:55 Asia/Kolkata] PHP Warning:  Undefined array key "visitdesc" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 122
+[15-Dec-2025 12:29:55 Asia/Kolkata] PHP Warning:  Undefined variable $expire in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Dec-2025 12:29:55 Asia/Kolkata] PHP Warning:  Undefined array key 1 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Dec-2025 12:29:55 Asia/Kolkata] PHP Warning:  Undefined array key 2 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Dec-2025 12:29:55 Asia/Kolkata] PHP Warning:  Undefined array key "nationality" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 111
+[15-Dec-2025 12:29:55 Asia/Kolkata] PHP Warning:  Undefined array key "visitdesc" in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 122
+[15-Dec-2025 12:29:55 Asia/Kolkata] PHP Warning:  Undefined variable $expire in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Dec-2025 12:29:55 Asia/Kolkata] PHP Warning:  Undefined array key 1 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Dec-2025 12:29:55 Asia/Kolkata] PHP Warning:  Undefined array key 2 in /home4/csismxq9/crm.realgrow.in/Receptionist/allvisitor.php on line 125
+[15-Dec-2025 12:29:59 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[15-Dec-2025 12:30:52 Asia/Kolkata] PHP Warning:  Undefined variable $cpid1 in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform_back.php on line 55
+[15-Dec-2025 12:30:52 Asia/Kolkata] PHP Warning:  Undefined variable $cpid1 in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform_back.php on line 65
+[15-Dec-2025 12:31:04 Asia/Kolkata] PHP Warning:  Undefined variable $mobile in /home4/csismxq9/crm.realgrow.in/Receptionist/visitform.php on line 149
+[15-Dec-2025 12:31:09 Asia/Kolkata] PHP Warning:  Undefined array key "id" in /home4/csismxq9/crm.realgrow.in/Receptionist/dashboard.php on line 612
+[15-Dec-2025 12:31:19 Asia/Kolkata] PHP Warning:  Undefined array key "address" in /home4/csismxq9/crm.realgrow.in/Receptionist/Edit_profile.php on line 20
+[15-Dec-2025 12:31:29 Asia/Kolkata] PHP Warning:  Undefined array key "id" in /home4/csismxq9/crm.realgrow.in/Receptionist/dashboard.php on line 612
